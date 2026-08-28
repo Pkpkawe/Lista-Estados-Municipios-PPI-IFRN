@@ -8,9 +8,7 @@ Este projeto foi desenvolvido como atividade prática para fixar os conceitos de
 
 ## 📸 Demonstração
 
-![Tela do projeto](./screenshot.png)
-
-> *Substitua pelo caminho da sua captura de tela.*
+![Tela do projeto](./result.png)
 
 ---
 
